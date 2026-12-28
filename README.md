@@ -1,0 +1,40 @@
+# Mohammad Lawal
+
+**Software Engineer · Websites, Business Automation & Technical Writing**
+
+Nigeria (WAT / UTC+1) · Remote worldwide · Available for projects
+
+---
+
+I'm a software engineer and freelance web developer with **7+ years** of experience (since December 2019), with a B.Sc. in Computer Software Engineering from **Baze University** (2016–2019). I also work as an occasional lecturer.
+
+## What I build
+
+- **Fast small-business websites & fixes** — mobile-first single pages that load fast, explain the service, and take inquiries; domain connected and tested.
+- **Lead-capture + Google Workspace automations** — forms that collect answers, score priority, route leads to the right queue, log to a Google Sheet, and send an instant auto-reply (Apps Script).
+- **Monitoring / internal tool MVPs** — small internal dashboards that replace a messy spreadsheet: live status, alerts, filters, CSV export, and simple handover docs.
+- **Clear technical writing** — plain-English explanations of technical topics for general audiences.
+
+## Live portfolio & demos
+
+**Portfolio:** [abba52.github.io](https://abba52.github.io)
+
+Three working interactive demos you can open and try in your browser:
+
+- [Lead Capture & Auto-Routing](https://abba52.github.io/demos/lead-capture.html) — validation, High/Medium/Low priority scoring, routing queue, SLA target, leads tracker, and auto-reply preview.
+- [Clearline Home & Studio Cleaning — Concept Site Redesign](https://abba52.github.io/demos/service-site.html) — illustrative concept site (not a real client): services, live package estimator, FAQ, and a working quote modal.
+- [NimbusOps — Service Health Dashboard](https://abba52.github.io/demos/monitoring-dashboard.html) — simulated telemetry with live sparklines, status filters, alert acknowledgement, event log, and CSV export.
+
+All three run fully in the browser with zero dependencies, no sign-up, and no server.
+
+## Links
+
+- **Portfolio:** https://abba52.github.io
+- **LinkedIn:** [linkedin.com/in/mohammadlawal52](https://www.linkedin.com/in/mohammadlawal52/)
+- **LinkedIn Services:** [Service page](https://www.linkedin.com/services/page/140373349728113317/)
+- **Sample Technical Script:** [Why AI Hallucinations Happen (Google Doc)](https://docs.google.com/document/d/1Sd7hojyKDUjU0CgzQ8CO343488tPsXNKadreIVsbbRg/edit)
+- **Email:** [mohammadlawal5222@gmail.com](mailto:mohammadlawal5222@gmail.com)
+
+## Transparency
+
+Every demo is clearly labelled as a working self-built demo or interactive concept. No fabricated clients, testimonials, ratings, revenue figures, or placeholder links.
