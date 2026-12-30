@@ -27,6 +27,14 @@ Three working interactive demos you can open and try in your browser:
 
 All three run fully in the browser with zero dependencies, no sign-up, and no server.
 
+## Project showcases on GitHub
+
+- **[lead-capture-apps-script](https://github.com/Abba52/lead-capture-apps-script)** — lead capture & auto-routing: validation, priority scoring, queue routing, tracker and auto-reply preview ([live demo](https://abba52.github.io/demos/lead-capture.html)).
+- **[service-site-starter](https://github.com/Abba52/service-site-starter)** — responsive service-business website template with an instant package estimator and quote flow ([live preview](https://abba52.github.io/demos/service-site.html)).
+- **[status-hub-dashboard](https://github.com/Abba52/status-hub-dashboard)** — ops & service-health dashboard: SVG sparklines, status filters, alert acknowledgement, CSV export ([live preview](https://abba52.github.io/demos/monitoring-dashboard.html)).
+- **[explainer-video-pipeline](https://github.com/Abba52/explainer-video-pipeline)** — Python + Matplotlib + FFmpeg pipeline behind my 90-second plain-English explainer videos ([channel](https://www.youtube.com/@All-In-OnePlace)).
+- **[fx-backtest-engine](https://github.com/Abba52/fx-backtest-engine)** — Python Forex backtester for five mechanical strategies with real spread math and an independent verifier.
+
 ## Links
 
 - **Portfolio:** https://abba52.github.io
