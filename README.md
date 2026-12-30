@@ -29,6 +29,7 @@ All three run fully in the browser with zero dependencies, no sign-up, and no se
 
 ## Project showcases on GitHub
 
+- **[everything-market](https://github.com/Abba52/everything-market)** — full-stack multi-department e-commerce marketplace (Cars, Food, Clothes & Shoes, Gadgets, Home & Digital) built with Python, Flask, SQLite and a custom vanilla-JS UI: live admin with dynamic departments, cart & checkout, order tracking, seller inbox and reviews.
 - **[lead-capture-apps-script](https://github.com/Abba52/lead-capture-apps-script)** — lead capture & auto-routing: validation, priority scoring, queue routing, tracker and auto-reply preview ([live demo](https://abba52.github.io/demos/lead-capture.html)).
 - **[service-site-starter](https://github.com/Abba52/service-site-starter)** — responsive service-business website template with an instant package estimator and quote flow ([live preview](https://abba52.github.io/demos/service-site.html)).
 - **[status-hub-dashboard](https://github.com/Abba52/status-hub-dashboard)** — ops & service-health dashboard: SVG sparklines, status filters, alert acknowledgement, CSV export ([live preview](https://abba52.github.io/demos/monitoring-dashboard.html)).
