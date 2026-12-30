@@ -34,6 +34,7 @@ All three run fully in the browser with zero dependencies, no sign-up, and no se
 - **[status-hub-dashboard](https://github.com/Abba52/status-hub-dashboard)** — ops & service-health dashboard: SVG sparklines, status filters, alert acknowledgement, CSV export ([live preview](https://abba52.github.io/demos/monitoring-dashboard.html)).
 - **[explainer-video-pipeline](https://github.com/Abba52/explainer-video-pipeline)** — Python + Matplotlib + FFmpeg pipeline behind my 90-second plain-English explainer videos ([channel](https://www.youtube.com/@All-In-OnePlace)).
 - **[fx-backtest-engine](https://github.com/Abba52/fx-backtest-engine)** — Python Forex backtester for five mechanical strategies with real spread math and an independent verifier.
+- **[nigeria-dev-utils-api](https://github.com/Abba52/nigeria-dev-utils-api)** — Flask REST API of Nigerian developer utilities: 36 states + FCT, 25 bank NIP codes, WAT time, Naira formatting and phone validation, with an interactive API explorer and 46 passing tests.
 
 ## Links
 
